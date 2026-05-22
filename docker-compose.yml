@@ -1,0 +1,31 @@
+version: "3.9"
+
+services:
+  jarvis-backend:
+    build: .
+    container_name: jarvis-backend
+    ports:
+      - "8741:8741"
+    environment:
+      - JARVIS_ENV=production
+      - JARVIS_HOST=0.0.0.0
+      - JARVIS_PORT=8741
+      - DATABASE_URL=sqlite+aiosqlite:///./data/jarvis.db
+    env_file:
+      - .env
+    volumes:
+      - jarvis-data:/app/data
+      - jarvis-logs:/app/logs
+      - jarvis-models:/app/models
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import httpx; httpx.get('http://localhost:8741/health').raise_for_status()"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  jarvis-data:
+  jarvis-logs:
+  jarvis-models:

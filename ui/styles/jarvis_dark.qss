@@ -1,0 +1,237 @@
+/* ============================================================
+   JARVIS Dark Theme — Iron Man Inspired Futuristic UI
+   ============================================================ */
+
+/* === Global Reset === */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", "Rajdhani", sans-serif;
+    color: #E8F4FD;
+}
+
+QMainWindow, QWidget {
+    background-color: #0A0E17;
+}
+
+/* === Scrollbar === */
+QScrollBar:vertical {
+    background: #0D1423;
+    width: 8px;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical {
+    background: rgba(0, 212, 255, 0.3);
+    border-radius: 4px;
+    min-height: 30px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: rgba(0, 212, 255, 0.5);
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QScrollBar:horizontal {
+    background: #0D1423;
+    height: 8px;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:horizontal {
+    background: rgba(0, 212, 255, 0.3);
+    border-radius: 4px;
+    min-width: 30px;
+}
+
+/* === Labels === */
+QLabel {
+    color: #E8F4FD;
+    background: transparent;
+}
+
+QLabel#title {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #00D4FF;
+}
+
+QLabel#subtitle {
+    font-size: 14px;
+    color: #7B8FA3;
+}
+
+/* === Line Edit (Text Input) === */
+QLineEdit {
+    background: rgba(13, 20, 35, 0.9);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 14px;
+    color: #E8F4FD;
+    selection-background-color: rgba(0, 212, 255, 0.3);
+}
+
+QLineEdit:focus {
+    border-color: #00D4FF;
+    background: rgba(13, 20, 35, 0.95);
+}
+
+QLineEdit:hover {
+    border-color: rgba(0, 212, 255, 0.4);
+}
+
+/* === Text Edit === */
+QTextEdit, QPlainTextEdit {
+    background: rgba(13, 20, 35, 0.85);
+    border: 1px solid rgba(0, 212, 255, 0.15);
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 13px;
+    color: #E8F4FD;
+}
+
+/* === Push Button === */
+QPushButton {
+    background: rgba(0, 212, 255, 0.1);
+    border: 1px solid rgba(0, 212, 255, 0.3);
+    border-radius: 8px;
+    padding: 8px 20px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #00D4FF;
+    letter-spacing: 1px;
+}
+
+QPushButton:hover {
+    background: rgba(0, 212, 255, 0.2);
+    border-color: #00D4FF;
+}
+
+QPushButton:pressed {
+    background: rgba(0, 212, 255, 0.3);
+}
+
+QPushButton#primary {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #00D4FF, stop:1 #0A84FF);
+    color: #0A0E17;
+    border: none;
+}
+
+QPushButton#primary:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #33DDFF, stop:1 #3399FF);
+}
+
+QPushButton#danger {
+    border-color: rgba(255, 51, 102, 0.3);
+    color: #FF3366;
+    background: rgba(255, 51, 102, 0.1);
+}
+
+QPushButton#danger:hover {
+    background: rgba(255, 51, 102, 0.2);
+    border-color: #FF3366;
+}
+
+/* === Combo Box === */
+QComboBox {
+    background: rgba(13, 20, 35, 0.9);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: #E8F4FD;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 30px;
+}
+
+QComboBox QAbstractItemView {
+    background: #0D1423;
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    selection-background-color: rgba(0, 212, 255, 0.2);
+}
+
+/* === Tab Widget === */
+QTabWidget::pane {
+    border: 1px solid rgba(0, 212, 255, 0.15);
+    border-radius: 8px;
+    background: rgba(13, 20, 35, 0.5);
+}
+
+QTabBar::tab {
+    background: transparent;
+    border: none;
+    padding: 8px 16px;
+    color: #7B8FA3;
+    font-weight: bold;
+}
+
+QTabBar::tab:selected {
+    color: #00D4FF;
+    border-bottom: 2px solid #00D4FF;
+}
+
+QTabBar::tab:hover {
+    color: #E8F4FD;
+}
+
+/* === Progress Bar === */
+QProgressBar {
+    background: rgba(13, 20, 35, 0.8);
+    border: 1px solid rgba(0, 212, 255, 0.15);
+    border-radius: 4px;
+    height: 6px;
+    text-align: center;
+}
+
+QProgressBar::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #00D4FF, stop:1 #0A84FF);
+    border-radius: 4px;
+}
+
+/* === Tooltip === */
+QToolTip {
+    background: #1A2332;
+    border: 1px solid rgba(0, 212, 255, 0.3);
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: #E8F4FD;
+    font-size: 12px;
+}
+
+/* === Menu === */
+QMenu {
+    background: #0D1423;
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    border-radius: 8px;
+    padding: 4px;
+}
+
+QMenu::item {
+    padding: 8px 24px;
+    border-radius: 4px;
+}
+
+QMenu::item:selected {
+    background: rgba(0, 212, 255, 0.15);
+}
+
+/* === Splitter === */
+QSplitter::handle {
+    background: rgba(0, 212, 255, 0.1);
+    width: 2px;
+}
+
+QSplitter::handle:hover {
+    background: rgba(0, 212, 255, 0.3);
+}
